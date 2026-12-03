@@ -1,0 +1,8 @@
+ARTISANPILOT V5 — REFONTE FRED ÉLECTRIQUE
+Extraire intégralement le ZIP, puis ouvrir fred-electrique.html (vitrine) ou index.html (ArtisanPilot).
+5 pages principales, 9 pages services, 3 fiches projets. Navigation locale, filtres, FAQ, formulaire de devis préparatoire.
+Les visuels d’illustration et le logo sont liés au site officiel Fred Électrique : connexion Internet nécessaire. Ils n’ont pas pu être téléchargés localement. Un motif graphique prend le relais si le chargement échoue. Les photographies d’illustration ne sont pas des réalisations. Vérifier leurs droits avant publication.
+Les fiches projets sont des modèles à compléter avec des photos et données validées. Aucun projet ou avis client fictif n’est présenté comme réel. Pour ajouter un projet, dupliquer une fiche et ajouter une carte dans fred-realisations.html, ainsi que dans fred-electrique.html si nécessaire.
+Le formulaire prépare, copie ou télécharge la demande, sans envoi. Le contact officiel est accessible par lien. Les contenus et mentions légales restent à valider avant publication. Le site officiel n’a pas été modifié. Les pages Fred sont marquées noindex pour cette démo.
+
+V5 : six illustrations locales de services, dont les deux photos fournies (recharge et chauffage), et quatre illustrations générées (conformité, surveillance, réseau et solaire). Elles ne représentent pas des chantiers Fred Électrique. La photo chauffage d’origine est de 330 × 220 px. Le logo et les anciennes photos (électricité, éclairage, domotique) restent distants. Toutes les cartes ont un format 16:9.
