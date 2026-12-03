@@ -12,3 +12,6 @@
 /* V5 : même cadre photographique pour toutes les cartes de services */
 .service-visual{height:auto;aspect-ratio:16/9;background:#e6e9e9}.service-visual img,.detail-visual img{object-fit:cover;object-position:center}.detail-visual.local-photo{min-height:0;aspect-ratio:3/2}.service-visual .photo-credit,.detail-visual .photo-credit{top:9px;right:9px;background:#17262eaa;color:#fff;font-size:.62rem;line-height:1.35;padding:4px 7px}.service-visual.local-photo img[src*="chauffage"]{object-position:center 55%}.service-visual.local-photo img[src*="recharge"]{object-position:center 46%}
 @media(max-width:700px){.service-visual{height:auto;aspect-ratio:16/9}.detail-visual.local-photo{min-height:0;aspect-ratio:3/2}}
+
+/* Envoi du formulaire */
+.form-trap{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}.form-status{margin:0;padding:14px 16px;border-radius:10px;font-size:.95rem;line-height:1.55;background:#eef2f6;color:#23303a}.form-status[hidden]{display:none}.form-status[data-state=success]{background:#e8f4e9;color:#175629}.form-status[data-state=error]{background:#fff0ee;color:#8b2525}.form button:disabled{opacity:.65;cursor:wait}
