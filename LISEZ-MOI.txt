@@ -1,0 +1,18 @@
+FRED ÉLECTRIQUE — SITE AUTONOME
+
+Ouvrir index.html dans Chrome après extraction intégrale du ZIP.
+Le site comporte 14 pages : accueil, services, réalisations, à propos, contact et 9 pages de services. Aucun fichier ArtisanPilot.
+
+AVANT PUBLICATION (notes internes, non visibles dans le site)
+- Le portfolio renvoie à la galerie existante. Les trois fiches de chantier non documentées ont été retirées ; les cartes présentent des types de travaux, pas des références de chantiers.
+- Les six images locales sont des illustrations de services (deux fournies et quatre générées). Vérifier les droits de publication. Les trois anciennes photos et le logo utilisent encore les URL du site existant et nécessitent Internet. Prévoir des copies locales autorisées avant de remplacer le site actuel.
+- Vérifier les coordonnées, le numéro de TVA, les informations de l’entreprise et les mentions légales/confidentialité. Les balises noindex sont conservées pendant la validation ; les retirer à la mise en ligne définitive pour permettre l’indexation.
+
+NOUVEAU FORMULAIRE — ENVOI DIRECT
+Le formulaire de contact envoie directement au serveur (envoyer.php), sans ouvrir de messagerie.
+1. Adresse de réception confirmée : info@fred-electrique.com (déjà configurée).
+2. L'envoi est activé dans mail-config.php et l'expéditeur est info@fred-electrique.com. Vérifier que l'hébergeur autorise cette adresse d'expédition ; adapter le transport si nécessaire.
+3. Publier l'ensemble du dossier sur un hébergement HTTPS avec PHP 8.1+ et mail() correctement configuré (ou adapter le transport à un SMTP authentifié si l'hébergeur l'exige). Ne jamais servir les fichiers PHP en texte brut. Configurer SPF/DKIM avec l'hébergeur.
+4. Effectuer un vrai envoi de test, vérifier la boîte de réception et les indésirables, puis vérifier que Répondre adresse bien le client. Le retour positif de mail() signifie que le serveur a accepté le message, pas que la boîte l'a reçu.
+5. Vérifier la politique de confidentialité et compléter les protections antispam selon le trafic (champ piège, validation et limitation par IP déjà présents).
+Test local interface : depuis le dossier, lancer php -S localhost:8000 puis ouvrir http://localhost:8000/. Le formulaire doit être utilisé sur un serveur PHP, pas en ouvrant directement le HTML. Aucun courriel réel n'a été envoyé pendant la préparation de cette version.
